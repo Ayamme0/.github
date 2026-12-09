@@ -1,0 +1,44 @@
+name: Security test
+description: Teste de segurança autorizado em sistema próprio
+title: "[Security] "
+labels: ["security-test"]
+projects: ["Ayamme0/4"]
+body:
+  - type: input
+    id: alvo
+    attributes:
+      label: Alvo
+      description: Repo, serviço ou URL próprios.
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de teste
+      multiple: true
+      options:
+        - Revisão de código / SAST
+        - Dependências (CVE)
+        - Segredos expostos
+        - Autenticação / autorização
+        - Validação de entrada (injeção, XSS)
+        - Configuração / infraestrutura
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Escopo autorizado e limites
+      description: O que pode ser testado e onde (nunca produção sem combinar; nada de DoS).
+    validations:
+      required: true
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critério de aceite
+      description: Lista verificável. O agente só abre PR quando tudo isto for comprovado.
+      placeholder: |
+        - [ ] ...
+        - [ ] Comando para validar: ...
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: Projeto grande
+description: "Épico: quebre em sub-issues. O agente NÃO pega este card direto."
+title: "[Projeto] "
+labels: ["epic"]
+projects: ["Ayamme0/4"]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que precisa existir/mudar ao final, em 1-3 frases.
+    validations:
+      required: true
+  - type: textarea
+    id: subtarefas
+    attributes:
+      label: Sub-issues
+      description: Cada item vira uma issue própria (Feature/Bug/Improvement) e só ela vai para "Pronto p/ agente".
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: riscos
+    attributes:
+      label: Riscos e decisões em aberto
+  - type: textarea
+    id: fora
+    attributes:
+      label: Fora do escopo
+      description: O que NÃO deve ser tocado.

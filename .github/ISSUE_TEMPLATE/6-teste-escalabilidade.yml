@@ -1,0 +1,44 @@
+name: Teste de escalabilidade
+description: Teste de carga/performance com meta numérica
+title: "[Escala] "
+labels: ["scalability-test"]
+projects: ["Ayamme0/4"]
+body:
+  - type: input
+    id: alvo
+    attributes:
+      label: Alvo
+      description: Endpoint, job ou serviço.
+    validations:
+      required: true
+  - type: textarea
+    id: cenario
+    attributes:
+      label: Cenário de carga
+      description: Usuários/RPS, duração, padrão (rampa, pico, constante), volume de dados.
+    validations:
+      required: true
+  - type: textarea
+    id: meta
+    attributes:
+      label: Meta
+      description: "Números que definem sucesso (ex.: p95 < 300 ms a 200 RPS, erro < 0,1%)."
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente
+      description: Onde roda (local, staging, VPS de teste). Nunca produção sem combinar.
+    validations:
+      required: true
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critério de aceite
+      description: Lista verificável. O agente só abre PR quando tudo isto for comprovado.
+      placeholder: |
+        - [ ] ...
+        - [ ] Comando para validar: ...
+    validations:
+      required: true
