@@ -1,0 +1,37 @@
+name: Bug
+description: Algo quebrado ou se comportando errado
+title: "[Bug] "
+labels: ["bug"]
+projects: ["Ayamme0/4"]
+body:
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Esperado vs. atual
+      description: O que deveria acontecer e o que acontece (cole erro/log).
+    validations:
+      required: true
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critério de aceite
+      description: Lista verificável. O agente só abre PR quando tudo isto for comprovado.
+      placeholder: |
+        - [ ] ...
+        - [ ] Comando para validar: ...
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Arquivos / contexto
+      description: Onde mexer, links, decisões já tomadas.
