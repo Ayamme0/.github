@@ -1,7 +1,7 @@
 name: Improvement
 description: Melhoria em algo que já existe (refactor, performance, DX, UI)
 title: "[Improvement] "
-labels: ["improvement"]
+labels: ["enhancement"]
 projects: ["Ayamme0/4"]
 body:
   - type: textarea

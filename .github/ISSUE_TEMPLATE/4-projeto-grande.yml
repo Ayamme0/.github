@@ -1,7 +1,7 @@
 name: Projeto grande
 description: "Épico: quebre em sub-issues. O agente NÃO pega este card direto."
 title: "[Projeto] "
-labels: ["epic"]
+labels: ["enhancement"]
 projects: ["Ayamme0/4"]
 body:
   - type: textarea

@@ -1,7 +1,7 @@
 name: Teste de escalabilidade
 description: Teste de carga/performance com meta numérica
 title: "[Escala] "
-labels: ["scalability-test"]
+labels: ["enhancement"]
 projects: ["Ayamme0/4"]
 body:
   - type: input

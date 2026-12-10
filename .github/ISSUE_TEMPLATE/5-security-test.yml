@@ -1,7 +1,7 @@
 name: Security test
 description: Teste de segurança autorizado em sistema próprio
 title: "[Security] "
-labels: ["security-test"]
+labels: ["enhancement"]
 projects: ["Ayamme0/4"]
 body:
   - type: input

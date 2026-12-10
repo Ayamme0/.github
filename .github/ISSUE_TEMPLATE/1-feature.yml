@@ -1,7 +1,7 @@
 name: Feature
 description: Funcionalidade nova
 title: "[Feature] "
-labels: ["feature"]
+labels: ["enhancement"]
 projects: ["Ayamme0/4"]
 body:
   - type: textarea
